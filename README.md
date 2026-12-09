@@ -1,6 +1,8 @@
 # gates-doctor
 
-**Read-only audit of a GitHub repository's quality and security gates.** One command, a score out of 100, and the exact fix for every gap.
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor%20on%20GitHub-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/JankoD84)
+
+**Read-only CLI that audits a GitHub repository's branch protection, supply-chain and Actions security gates.** One command, a score out of 100, and the exact fix for every gap.
 
 ```bash
 GITHUB_TOKEN=$(gh auth token) python3 gates_doctor.py your-org/your-repo
@@ -43,3 +45,22 @@ MIT License.
 Built by **Ján Ďuriš**, QA Automation Engineer (Playwright, Python, CI/CD). Part of a small set of open tools for release quality: [release-ready](https://github.com/JankoD84/release-ready) · [gates-doctor](https://github.com/JankoD84/gates-doctor) · [flaky-playwright-lab](https://github.com/JankoD84/flaky-playwright-lab) · [oncall-rota](https://github.com/JankoD84/oncall-rota) · [expiry-radar](https://github.com/JankoD84/expiry-radar) · [dependabot-tamer](https://github.com/JankoD84/dependabot-tamer)
 
 Flaky tests, slow CI or releases nobody trusts? Find me on [Upwork](https://www.upwork.com/freelancers/~0198692795e824559b) or [LinkedIn](https://www.linkedin.com/in/jduris).
+
+## Support this project
+
+If this project saves you time or helps improve your engineering workflows, consider supporting its continued development.
+
+Your sponsorship helps fund:
+
+- Open-source project maintenance and improvements.
+- Documentation, testing, and reliability.
+- Development infrastructure and equipment.
+- New features and independent technical research.
+
+Both monthly and one-time sponsorships are available.
+
+[Become a GitHub Sponsor](https://github.com/sponsors/JankoD84) · [Learn more about my sponsorship campaign](https://janduris.vercel.app/sponsors)
+
+Financial sponsorship is entirely optional. Bug reports, feedback, contributions, and sharing the project are also valuable ways to support this work.
+
+Thank you for supporting independent open-source development.
